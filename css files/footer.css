@@ -1,0 +1,24 @@
+/* Put the footer's direct child elements on one line. */
+footer {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 1rem;
+    margin: 1rem;
+
+    
+}
+
+/* Use <li> for related links; no per-item classes are needed for layout. */
+footer ul {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 1rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+    align-items: center;
+}

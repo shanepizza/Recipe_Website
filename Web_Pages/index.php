@@ -8,31 +8,22 @@
 	<title>Mac and Cheese Recipe</title>
 	<link rel="stylesheet" href="../css%20files/recipe.css">
 	<script src="../scripts/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css files/header.css">
+    <link rel="stylesheet" href="../css files/layout-debug.css">
+    <link rel="stylesheet" href="../includes/Login_page/login_modal.css">
+    <link rel="stylesheet" href="../css files/footer.css">
+    <script src="../scripts/asset-checker.js"></script>
+    <script src="../includes/Login_page/login_modal.js" defer></script>
 </head>
 <body>
 	<!-- put a header here -->
 	<div class="header-container">
-        <header>
-            <!-- In order, The header should contain: 
-             Hamburger menu, 
-             the site logo, 
-             Search bar,
-             User profile or account menu, (These will be "taped" off for future work).
-              -->
-            <div class="hamburger-menu">
-            </div>
-            <div class="site-logo">
-                <a href="index.php"><img class="logo-image" src="../images/logo.jpeg" alt="site logo"></a>
-            </div>
-            <div class="search-bar">
-            </div>
-            <div class="user-profile-menu">
-            </div>
-
-
-
-        </header>
+        <!-- include the header file here -->
+        <?php include dirname(__DIR__) . DIRECTORY_SEPARATOR . 'includes' . DIRECTORY_SEPARATOR . 'header.php'; ?>
     </div>
+    
     <div class="page-container">
         <div class="page-container-inner">
             <div class="sitenotice-container">
@@ -105,10 +96,15 @@
             
             
             
-            <div class="footer-container">
-            </div><!-- Close footer-container -->
+            
         </div><!-- Close page-container-inner -->
         </div><!-- Close page-container -->
-    </div>
+    </div><!-- Close page-container-outer -->
+
+
+
+    <div class="footer-container">
+                <?php include dirname(__DIR__) . DIRECTORY_SEPARATOR . 'includes' . DIRECTORY_SEPARATOR . 'footer.php'; ?>
+    </div><!-- Close footer-container -->
 </body>
 </html>

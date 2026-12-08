@@ -108,36 +108,12 @@ body {
 }
 
 
-
-.header-container div {
-    /* Add columns*/
-    
-    width: 100px;
-    height: 40px;
-    display: inline-block;
-    margin-right: 20px;
-    border: 1px solid #000000;
-    margin: 10px 20px
-}
-
-
-
-
-
 .image {
     display: block;
     max-width: 90%;
 
     height: auto;
     margin: 10px auto;
-}
-
-.logo-image {
-    display: block;
-    max-height: 100%;
-    height: auto;
-    margin: 0;
-    padding: 0;
 }
 
 .sub-header-content {
@@ -213,17 +189,6 @@ body {
         overflow-wrap: anywhere;
     }
 
-    .header-container header {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        padding: 10px;
-    }
-
-    .logo-image {
-        max-width: 100%;
-    }
-
     .sub-header-content {
         grid-template-columns: minmax(0, 1fr);
         grid-template-rows: auto;
@@ -257,12 +222,6 @@ body {
         padding: 12px;
     }
 
-    .header-container div {
-        margin: 0;
-        width: calc((100% - 10px) / 2);
-        box-sizing: border-box;
-    }
-
     .description-header h1 {
         font-size: 1.75rem;
     }
@@ -282,21 +241,6 @@ body {
 
     .content-container {
         overflow-wrap: anywhere;
-    }
-
-    .header-container header {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        padding: 10px;
-    }
-
-    .header-container div {
-        margin: 0;
-    }
-
-    .logo-image {
-        max-width: 100%;
     }
 
     .sub-header-content {
