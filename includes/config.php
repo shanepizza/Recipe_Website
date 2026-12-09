@@ -15,7 +15,7 @@ $navLinks = [
     
     [
         'label' => 'About',
-        'url' => 'about.php',
+        'url' => 'resources_used.php',
         'in_footer' => true
     ],
     [
