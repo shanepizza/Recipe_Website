@@ -1,0 +1,18 @@
+[TITLE]
+
+[URL]
+
+[RECIPE_INFO]
+Prep time: 30 mins | Cook time: 30 mins | Servings: 10
+
+[INGREDIENTS]
+
+
+[INSTRUCTIONS]
+
+
+[IMAGE_FILEPATH]
+images/
+
+[IMAGE_NAME]
+.png

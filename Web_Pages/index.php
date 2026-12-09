@@ -1,4 +1,5 @@
 <?php session_start(); ?>
+<?php include dirname(__DIR__) . DIRECTORY_SEPARATOR . 'includes' . DIRECTORY_SEPARATOR . 'db_connection.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
     
@@ -37,10 +38,16 @@
                             <h3>Contents</h3>
                         </div>
                             <ul class="left-menu-list">
-                                <li><a href="#">Table of Contents</a></li>
-                                <li><a href="#">TODO</a></li>
-                                <li><a href="#">Substitutions</a></li>
-                                <li><a href="#">Variations</a></li>
+                                <?php
+                                // Fetch all recipes from the database and display them as links in the left menu
+                                $result = $conn->query('SELECT URL, Title FROM recipe_website.recipes');
+                                if ($result) {
+                                    while ($row = $result->fetch_assoc()) {
+                                        echo '<li><a href="template.php?url=' . htmlspecialchars($row['URL']) . '">' . htmlspecialchars($row['Title']) . '</a></li>';
+                                    }
+                                }
+                                ?>
+                                <li><a href="template.php?url=classic-fluffy-pancakes">classic-fluffy-pancakes</a></li>
                             </ul>
                         </nav>
                     </div>
@@ -69,7 +76,7 @@
                                 <ul id="ingredients">
                                     <li><a href="stove-top-heat-levels.php">Stove Top Heat Levels</a></li>
                                     <li><a href="index.php">Index</a></li>
-                                    <li><a href="template.php">Template</a></li>
+                                    <li><a href="template.php?url=classic-fluffy-pancakes">Template</a></li>
                                     <li><a href="roux.php">Roux</a></li>
                                     <li><a href="mac_n_cheese_recipe.php">Mac and Cheese Recipe</a></li>
                                 </ul>

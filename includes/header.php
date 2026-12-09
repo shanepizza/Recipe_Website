@@ -19,7 +19,7 @@ if (!isset($_SESSION['loggedIn'])) {
                 <!-- Logo goes here -->
                  <a href="../Web_pages/index.php">
                     <!-- This is meant to be replaced once I have a proper logo -->
-                    <img class="logo-svg logo" src="../images/landscape-placeholder.svg" alt="Logo">
+                    <img class="logo-svg logo" src="../images/logo_big_words.svg" alt="Logo">
                  </a>
              </div>
             <div class="search-bar">
